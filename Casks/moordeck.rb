@@ -4,7 +4,7 @@ cask "moordeck" do
 
   url "https://dl.moordeck.com/client/v#{version}/Moordeck_#{version}_macos-arm64.dmg"
   name "Moordeck"
-  desc "Local-first anti-detect fingerprint browser and standard Local API engine"
+  desc "Local-first isolated Chromium browser and Zero-CDP MCP runtime for developers and AI agents"
   homepage "https://moordeck.com/"
 
   livecheck do
