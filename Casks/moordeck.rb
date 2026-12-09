@@ -1,6 +1,6 @@
 cask "moordeck" do
-  version "0.2.13"
-  sha256 "0c6bcc400ed474aedabc6294b02d4fb0521fce9e5bb9b3ae29d02b08832dae5e"
+  version "0.2.15"
+  sha256 "4d2438cf412012e163f8f6b9a1d0e6dec53776b71b5bc6743586db2ec1950989"
 
   url "https://dl.moordeck.com/client/v#{version}/Moordeck_#{version}_macos-arm64.dmg"
   name "Moordeck"
